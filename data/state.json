@@ -1,7 +1,7 @@
 {
  "year": 2026,
- "lastChart": "2026-12-05",
- "nextNo": 37,
+ "lastChart": "2026-12-12",
+ "nextNo": 40,
  "songs": [
   {
    "title": "The Fate Of Ophelia",
@@ -142,9 +142,9 @@
   {
    "title": "Choosin' Texas",
    "artist": "Ella Langley",
-   "top10": 48,
-   "wks": 58,
-   "rank": 1,
+   "top10": 49,
+   "wks": 59,
+   "rank": 7,
    "debut": "2025-11-01",
    "status": "song",
    "no": 4,
@@ -227,12 +227,12 @@
    "title": "Be Her",
    "artist": "Ella Langley",
    "top10": 24,
-   "wks": 41,
-   "rank": 29,
+   "wks": 42,
+   "rank": 43,
    "debut": "2026-02-28",
    "status": "song",
    "no": 11,
-   "lw": 22
+   "lw": 29
   },
   {
    "title": "Drop Dead",
@@ -277,11 +277,13 @@
    "artist": "Tame Impala & JENNIE",
    "top10": 27,
    "wks": 61,
-   "rank": 8,
+   "rank": null,
    "debut": "2025-10-11",
    "status": "song",
    "no": 13,
-   "lw": 3
+   "lw": null,
+   "lastRank": 8,
+   "lastWeek": "2026-12-05"
   },
   {
    "title": "Janice STFU",
@@ -409,11 +411,13 @@
    "artist": "Ariana Grande",
    "top10": 23,
    "wks": 26,
-   "rank": 27,
+   "rank": null,
    "debut": "2026-06-13",
    "status": "song",
    "no": 16,
-   "lw": 13
+   "lw": null,
+   "lastRank": 27,
+   "lastWeek": "2026-12-05"
   },
   {
    "title": "I Knew It, I Knew You",
@@ -432,12 +436,12 @@
    "title": "Stupid Song",
    "artist": "Olivia Rodrigo",
    "top10": 10,
-   "wks": 24,
-   "rank": 10,
+   "wks": 25,
+   "rank": 20,
    "debut": "2026-06-27",
    "status": "song",
    "no": 23,
-   "lw": 7
+   "lw": 10
   },
   {
    "title": "Honeybee",
@@ -457,67 +461,67 @@
    "title": "Boston",
    "artist": "Stella Lefty",
    "top10": 20,
-   "wks": 34,
-   "rank": 6,
+   "wks": 35,
+   "rank": 16,
    "debut": "2026-04-18",
    "status": "song",
    "no": 21,
-   "lw": 2
+   "lw": 6
   },
   {
    "title": "Been By Now",
    "artist": "Morgan Wallen",
    "top10": 16,
-   "wks": 18,
-   "rank": 28,
+   "wks": 19,
+   "rank": 47,
    "debut": "2026-08-08",
    "status": "song",
    "no": 22,
-   "lw": 18
+   "lw": 28
   },
   {
    "title": "Petal",
    "artist": "Ariana Grande",
    "top10": 1,
-   "wks": 17,
-   "rank": 45,
+   "wks": 18,
+   "rank": 55,
    "debut": "2026-08-15",
    "status": "watch",
    "no": null,
-   "lw": 37
+   "lw": 45
   },
   {
    "title": "BbY WOW",
    "artist": "Karol G With Judeline & rusowsky",
    "top10": 9,
-   "wks": 16,
-   "rank": 13,
+   "wks": 17,
+   "rank": 28,
    "debut": "2026-08-22",
    "status": "song",
    "no": 24,
-   "lw": 8
+   "lw": 13
   },
   {
    "title": "Last Thing You Need",
    "artist": "Morgan Wallen",
    "top10": 1,
-   "wks": 10,
-   "rank": 16,
+   "wks": 11,
+   "rank": 33,
    "debut": "2026-10-03",
    "status": "watch",
    "no": null,
-   "lw": 17
+   "lw": 16
   },
   {
    "title": "Patient Zero",
    "artist": "Taylor Swift",
    "top10": 6,
-   "wks": 9,
-   "rank": 22,
+   "wks": 10,
+   "rank": 32,
    "debut": "2026-10-10",
    "status": "song",
    "no": 26,
-   "lw": 12
+   "lw": 22
   },
   {
    "title": "Cleveland!",
@@ -563,67 +567,67 @@
    "title": "Solar Eclipse",
    "artist": "Drake & Don Toliver",
    "top10": 1,
-   "wks": 8,
-   "rank": 73,
+   "wks": 9,
+   "rank": 81,
    "debut": "2026-10-17",
    "status": "watch",
    "no": null,
-   "lw": 63
+   "lw": 73
   },
   {
    "title": "Babydoll",
    "artist": "Dominic Fike",
    "top10": 1,
-   "wks": 10,
-   "rank": 39,
+   "wks": 11,
+   "rank": 51,
    "debut": "2026-10-03",
    "status": "song",
    "no": 27,
-   "lw": 30
+   "lw": 39
   },
   {
    "title": "Nicole Kidman",
    "artist": "ADELA",
    "top10": 7,
-   "wks": 12,
-   "rank": 15,
+   "wks": 13,
+   "rank": 27,
    "debut": "2026-09-19",
    "status": "song",
    "no": 28,
-   "lw": 10
+   "lw": 15
   },
   {
    "title": "Housewife",
    "artist": "Tate McRae",
    "top10": 5,
-   "wks": 6,
-   "rank": 12,
+   "wks": 7,
+   "rank": 21,
    "debut": "2026-10-31",
    "status": "song",
    "no": 30,
-   "lw": 6
+   "lw": 12
   },
   {
    "title": "Expectations",
    "artist": "Olivia Rodrigo & Chappell Roan",
    "top10": 2,
-   "wks": 24,
-   "rank": 30,
+   "wks": 25,
+   "rank": 42,
    "debut": "2026-06-27",
    "status": "song",
    "no": 29,
-   "lw": 20
+   "lw": 30
   },
   {
    "title": "Lies",
    "artist": "Zach Bryan Featuring Lana Del Rey",
    "top10": 1,
-   "wks": 6,
-   "rank": 34,
+   "wks": 7,
+   "rank": 56,
    "debut": "2026-10-31",
    "status": "watch",
    "no": null,
-   "lw": 25
+   "lw": 34
   },
   {
    "title": "Thriller",
@@ -643,10 +647,10 @@
   {
    "title": "All I Want For Christmas Is You",
    "artist": "Mariah Carey",
-   "top10": 2,
-   "wks": 83,
-   "rank": 2,
-   "lw": 4,
+   "top10": 3,
+   "wks": 84,
+   "rank": 1,
+   "lw": 2,
    "debut": "2000-01-08",
    "status": "song",
    "no": 31,
@@ -655,10 +659,10 @@
   {
    "title": "Last Christmas",
    "artist": "Wham!",
-   "top10": 2,
-   "wks": 57,
+   "top10": 3,
+   "wks": 58,
    "rank": 3,
-   "lw": 5,
+   "lw": 3,
    "debut": "2017-01-07",
    "status": "song",
    "no": 32,
@@ -667,10 +671,10 @@
   {
    "title": "Jingle Bell Rock",
    "artist": "Bobby Helms",
-   "top10": 2,
-   "wks": 71,
-   "rank": 4,
-   "lw": 9,
+   "top10": 3,
+   "wks": 72,
+   "rank": 2,
+   "lw": 4,
    "debut": "1958-12-22",
    "status": "song",
    "no": 33,
@@ -679,10 +683,10 @@
   {
    "title": "Rockin' Around The Christmas Tree",
    "artist": "Brenda Lee",
-   "top10": 1,
-   "wks": 74,
-   "rank": 5,
-   "lw": 14,
+   "top10": 2,
+   "wks": 75,
+   "rank": 4,
+   "lw": 5,
    "debut": "1960-12-12",
    "status": "song",
    "no": 34,
@@ -691,10 +695,10 @@
   {
    "title": "It's The Most Wonderful Time Of The Year",
    "artist": "Andy Williams",
-   "top10": 1,
-   "wks": 55,
-   "rank": 7,
-   "lw": 27,
+   "top10": 2,
+   "wks": 56,
+   "rank": 5,
+   "lw": 7,
    "debut": "2017-01-07",
    "status": "song",
    "no": 35,
@@ -703,179 +707,230 @@
   {
    "title": "Santa Tell Me",
    "artist": "Ariana Grande",
-   "top10": 1,
-   "wks": 39,
-   "rank": 9,
-   "lw": 23,
+   "top10": 2,
+   "wks": 40,
+   "rank": 6,
+   "lw": 9,
    "debut": "2014-12-13",
    "status": "song",
    "no": 36,
    "since": "2026-12-05"
+  },
+  {
+   "title": "Underneath The Tree",
+   "artist": "Kelly Clarkson",
+   "top10": 1,
+   "wks": 43,
+   "rank": 8,
+   "lw": 14,
+   "debut": "2013-12-21",
+   "status": "song",
+   "no": 37,
+   "since": "2026-12-12"
+  },
+  {
+   "title": "Sleigh Ride",
+   "artist": "The Ronettes",
+   "top10": 1,
+   "wks": 42,
+   "rank": 9,
+   "lw": 17,
+   "debut": "2018-12-22",
+   "status": "song",
+   "no": 38,
+   "since": "2026-12-12"
+  },
+  {
+   "title": "Let It Snow! Let It Snow! Let It Snow!",
+   "artist": "Dean Martin",
+   "top10": 1,
+   "wks": 45,
+   "rank": 10,
+   "lw": 19,
+   "debut": "2018-12-15",
+   "status": "song",
+   "no": 39,
+   "since": "2026-12-12"
   }
  ],
  "top20": [
   {
    "rank": 1,
-   "title": "Choosin' Texas",
-   "artist": "Ella Langley",
-   "wks": 58,
-   "lw": 1,
-   "top10": 48
+   "title": "All I Want For Christmas Is You",
+   "artist": "Mariah Carey",
+   "wks": 84,
+   "lw": 2,
+   "top10": 3
   },
   {
    "rank": 2,
-   "title": "All I Want For Christmas Is You",
-   "artist": "Mariah Carey",
-   "wks": 83,
+   "title": "Jingle Bell Rock",
+   "artist": "Bobby Helms",
+   "wks": 72,
    "lw": 4,
-   "top10": 2
+   "top10": 3
   },
   {
    "rank": 3,
    "title": "Last Christmas",
    "artist": "Wham!",
-   "wks": 57,
+   "wks": 58,
+   "lw": 3,
+   "top10": 3
+  },
+  {
+   "rank": 4,
+   "title": "Rockin' Around The Christmas Tree",
+   "artist": "Brenda Lee",
+   "wks": 75,
    "lw": 5,
    "top10": 2
   },
   {
-   "rank": 4,
-   "title": "Jingle Bell Rock",
-   "artist": "Bobby Helms",
-   "wks": 71,
+   "rank": 5,
+   "title": "It's The Most Wonderful Time Of The Year",
+   "artist": "Andy Williams",
+   "wks": 56,
+   "lw": 7,
+   "top10": 2
+  },
+  {
+   "rank": 6,
+   "title": "Santa Tell Me",
+   "artist": "Ariana Grande",
+   "wks": 40,
    "lw": 9,
    "top10": 2
   },
   {
-   "rank": 5,
-   "title": "Rockin' Around The Christmas Tree",
-   "artist": "Brenda Lee",
-   "wks": 74,
+   "rank": 7,
+   "title": "Choosin' Texas",
+   "artist": "Ella Langley",
+   "wks": 59,
+   "lw": 1,
+   "top10": 49
+  },
+  {
+   "rank": 8,
+   "title": "Underneath The Tree",
+   "artist": "Kelly Clarkson",
+   "wks": 43,
    "lw": 14,
    "top10": 1
   },
   {
-   "rank": 6,
-   "title": "Boston",
-   "artist": "Stella Lefty",
-   "wks": 34,
-   "lw": 2,
-   "top10": 20
-  },
-  {
-   "rank": 7,
-   "title": "It's The Most Wonderful Time Of The Year",
-   "artist": "Andy Williams",
-   "wks": 55,
-   "lw": 27,
-   "top10": 1
-  },
-  {
-   "rank": 8,
-   "title": "Dracula",
-   "artist": "Tame Impala & JENNIE",
-   "wks": 61,
-   "lw": 3,
-   "top10": 27
-  },
-  {
    "rank": 9,
-   "title": "Santa Tell Me",
-   "artist": "Ariana Grande",
-   "wks": 39,
-   "lw": 23,
-   "top10": 1
-  },
-  {
-   "rank": 10,
-   "title": "Stupid Song",
-   "artist": "Olivia Rodrigo",
-   "wks": 24,
-   "lw": 7,
-   "top10": 10
-  },
-  {
-   "rank": 11,
-   "title": "Flower In A Hurricane",
-   "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
-   "wks": 6,
-   "lw": 45,
-   "top10": 0
-  },
-  {
-   "rank": 12,
-   "title": "Housewife",
-   "artist": "Tate McRae",
-   "wks": 6,
-   "lw": 6,
-   "top10": 5
-  },
-  {
-   "rank": 13,
-   "title": "BbY WOW",
-   "artist": "Karol G With Judeline & rusowsky",
-   "wks": 16,
-   "lw": 8,
-   "top10": 9
-  },
-  {
-   "rank": 14,
-   "title": "Underneath The Tree",
-   "artist": "Kelly Clarkson",
+   "title": "Sleigh Ride",
+   "artist": "The Ronettes",
    "wks": 42,
-   "lw": 28,
-   "top10": 0
-  },
-  {
-   "rank": 15,
-   "title": "Nicole Kidman",
-   "artist": "ADELA",
-   "wks": 12,
-   "lw": 10,
-   "top10": 7
-  },
-  {
-   "rank": 16,
-   "title": "Last Thing You Need",
-   "artist": "Morgan Wallen",
-   "wks": 10,
    "lw": 17,
    "top10": 1
   },
   {
+   "rank": 10,
+   "title": "Let It Snow! Let It Snow! Let It Snow!",
+   "artist": "Dean Martin",
+   "wks": 45,
+   "lw": 19,
+   "top10": 1
+  },
+  {
+   "rank": 11,
+   "title": "The Christmas Song (Merry Christmas To You)",
+   "artist": "Nat \"King\" Cole",
+   "wks": 59,
+   "lw": 20,
+   "top10": 0
+  },
+  {
+   "rank": 12,
+   "title": "Feliz Navidad",
+   "artist": "Jose Feliciano",
+   "wks": 46,
+   "lw": 21,
+   "top10": 0
+  },
+  {
+   "rank": 13,
+   "title": "A Holly Jolly Christmas",
+   "artist": "Burl Ives",
+   "wks": 54,
+   "lw": 25,
+   "top10": 0
+  },
+  {
+   "rank": 14,
+   "title": "Christmas (Baby Please Come Home)",
+   "artist": "Darlene Love",
+   "wks": 35,
+   "lw": 24,
+   "top10": 0
+  },
+  {
+   "rank": 15,
+   "title": "It's Beginning To Look A Lot Like Christmas",
+   "artist": "Michael Buble",
+   "wks": 34,
+   "lw": 26,
+   "top10": 0
+  },
+  {
+   "rank": 16,
+   "title": "Boston",
+   "artist": "Stella Lefty",
+   "wks": 35,
+   "lw": 6,
+   "top10": 20
+  },
+  {
    "rank": 17,
-   "title": "Sleigh Ride",
-   "artist": "The Ronettes",
-   "wks": 41,
-   "lw": 33,
+   "title": "Jingle Bells",
+   "artist": "Frank Sinatra With The Orchestra & Chorus Of Gordon Jenkins",
+   "wks": 25,
+   "lw": 31,
    "top10": 0
   },
   {
    "rank": 18,
-   "title": "Stop The Wedding!",
-   "artist": "Ashe",
-   "wks": 12,
-   "lw": 11,
+   "title": "Deck The Halls",
+   "artist": "Nat King Cole",
+   "wks": 24,
+   "lw": 37,
    "top10": 0
   },
   {
    "rank": 19,
-   "title": "Let It Snow! Let It Snow! Let It Snow!",
-   "artist": "Dean Martin",
-   "wks": 44,
-   "lw": 32,
+   "title": "White Christmas (1947)",
+   "artist": "Bing Crosby With Ken Darby Singers & John Scott Trotter & His Orchestra",
+   "wks": 46,
+   "lw": 35,
    "top10": 0
   },
   {
    "rank": 20,
-   "title": "The Christmas Song (Merry Christmas To You)",
-   "artist": "Nat \"King\" Cole",
-   "wks": 58,
-   "lw": 31,
-   "top10": 0
+   "title": "Stupid Song",
+   "artist": "Olivia Rodrigo",
+   "wks": 25,
+   "lw": 10,
+   "top10": 10
   }
  ],
  "log": [
+  {
+   "chart": "2026-12-12",
+   "newTop10": [
+    "Underneath The Tree",
+    "Sleigh Ride",
+    "Let It Snow! Let It Snow! Let It Snow!"
+   ],
+   "newSong": [
+    "Underneath The Tree",
+    "Sleigh Ride",
+    "Let It Snow! Let It Snow! Let It Snow!"
+   ],
+   "dropped": [],
+   "revived": []
+  },
   {
    "chart": "2026-12-05",
    "newTop10": [
@@ -943,5 +998,5 @@
    "revived": []
   }
  ],
- "updated": "2026-12-02T21:13:29.900Z"
+ "updated": "2026-12-09T10:53:38.811Z"
 }
