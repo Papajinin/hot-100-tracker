@@ -1,6 +1,6 @@
 {
  "year": 2026,
- "lastChart": "2026-12-19",
+ "lastChart": "2026-12-26",
  "nextNo": 42,
  "songs": [
   {
@@ -229,12 +229,12 @@
    "title": "Be Her",
    "artist": "Ella Langley",
    "top10": 24,
-   "wks": 43,
-   "rank": 53,
+   "wks": 44,
+   "rank": 58,
    "debut": "2026-02-28",
    "status": "song",
    "no": 11,
-   "lw": 43
+   "lw": 53
   },
   {
    "title": "Drop Dead",
@@ -438,12 +438,12 @@
    "title": "Stupid Song",
    "artist": "Olivia Rodrigo",
    "top10": 10,
-   "wks": 26,
-   "rank": 29,
+   "wks": 27,
+   "rank": 42,
    "debut": "2026-06-27",
    "status": "song",
    "no": 23,
-   "lw": 20
+   "lw": 29
   },
   {
    "title": "Honeybee",
@@ -463,67 +463,69 @@
    "title": "Boston",
    "artist": "Stella Lefty",
    "top10": 20,
-   "wks": 36,
-   "rank": 21,
+   "wks": 37,
+   "rank": 30,
    "debut": "2026-04-18",
    "status": "song",
    "no": 21,
-   "lw": 16
+   "lw": 21
   },
   {
    "title": "Been By Now",
    "artist": "Morgan Wallen",
    "top10": 16,
    "wks": 20,
-   "rank": 61,
+   "rank": null,
    "debut": "2026-08-08",
    "status": "song",
    "no": 22,
-   "lw": 47
+   "lw": null,
+   "lastRank": 61,
+   "lastWeek": "2026-12-19"
   },
   {
    "title": "Petal",
    "artist": "Ariana Grande",
    "top10": 1,
-   "wks": 19,
-   "rank": 69,
+   "wks": 20,
+   "rank": 61,
    "debut": "2026-08-15",
    "status": "watch",
    "no": null,
-   "lw": 55
+   "lw": 69
   },
   {
    "title": "BbY WOW",
    "artist": "Karol G With Judeline & rusowsky",
    "top10": 9,
-   "wks": 18,
-   "rank": 35,
+   "wks": 19,
+   "rank": 44,
    "debut": "2026-08-22",
    "status": "song",
    "no": 24,
-   "lw": 28
+   "lw": 35
   },
   {
    "title": "Last Thing You Need",
    "artist": "Morgan Wallen",
    "top10": 1,
-   "wks": 12,
-   "rank": 39,
+   "wks": 13,
+   "rank": 50,
    "debut": "2026-10-03",
    "status": "watch",
    "no": null,
-   "lw": 33
+   "lw": 39
   },
   {
    "title": "Patient Zero",
    "artist": "Taylor Swift",
    "top10": 6,
-   "wks": 11,
-   "rank": 41,
+   "wks": 12,
+   "rank": 52,
    "debut": "2026-10-10",
    "status": "song",
    "no": 26,
-   "lw": 32
+   "lw": 41
   },
   {
    "title": "Cleveland!",
@@ -569,67 +571,67 @@
    "title": "Solar Eclipse",
    "artist": "Drake & Don Toliver",
    "top10": 1,
-   "wks": 10,
-   "rank": 96,
+   "wks": 11,
+   "rank": 93,
    "debut": "2026-10-17",
    "status": "watch",
    "no": null,
-   "lw": 81
+   "lw": 96
   },
   {
    "title": "Babydoll",
    "artist": "Dominic Fike",
    "top10": 1,
-   "wks": 12,
-   "rank": 52,
+   "wks": 13,
+   "rank": 55,
    "debut": "2026-10-03",
    "status": "song",
    "no": 27,
-   "lw": 51
+   "lw": 52
   },
   {
    "title": "Nicole Kidman",
    "artist": "ADELA",
    "top10": 7,
-   "wks": 14,
-   "rank": 31,
+   "wks": 15,
+   "rank": 35,
    "debut": "2026-09-19",
    "status": "song",
    "no": 28,
-   "lw": 27
+   "lw": 31
   },
   {
    "title": "Housewife",
    "artist": "Tate McRae",
    "top10": 5,
-   "wks": 8,
-   "rank": 26,
+   "wks": 9,
+   "rank": 33,
    "debut": "2026-10-31",
    "status": "song",
    "no": 30,
-   "lw": 21
+   "lw": 26
   },
   {
    "title": "Expectations",
    "artist": "Olivia Rodrigo & Chappell Roan",
    "top10": 2,
-   "wks": 26,
-   "rank": 56,
+   "wks": 27,
+   "rank": 57,
    "debut": "2026-06-27",
    "status": "song",
    "no": 29,
-   "lw": 42
+   "lw": 56
   },
   {
    "title": "Lies",
    "artist": "Zach Bryan Featuring Lana Del Rey",
    "top10": 1,
-   "wks": 8,
-   "rank": 67,
+   "wks": 9,
+   "rank": 62,
    "debut": "2026-10-31",
    "status": "watch",
    "no": null,
-   "lw": 56
+   "lw": 67
   },
   {
    "title": "Thriller",
@@ -649,8 +651,8 @@
   {
    "title": "All I Want For Christmas Is You",
    "artist": "Mariah Carey",
-   "top10": 4,
-   "wks": 85,
+   "top10": 5,
+   "wks": 86,
    "rank": 1,
    "lw": 1,
    "debut": "2000-01-08",
@@ -661,10 +663,10 @@
   {
    "title": "Last Christmas",
    "artist": "Wham!",
-   "top10": 4,
-   "wks": 59,
-   "rank": 2,
-   "lw": 3,
+   "top10": 5,
+   "wks": 60,
+   "rank": 3,
+   "lw": 2,
    "debut": "2017-01-07",
    "status": "song",
    "no": 32,
@@ -673,10 +675,10 @@
   {
    "title": "Jingle Bell Rock",
    "artist": "Bobby Helms",
-   "top10": 4,
-   "wks": 73,
-   "rank": 3,
-   "lw": 2,
+   "top10": 5,
+   "wks": 74,
+   "rank": 2,
+   "lw": 3,
    "debut": "1958-12-22",
    "status": "song",
    "no": 33,
@@ -685,8 +687,8 @@
   {
    "title": "Rockin' Around The Christmas Tree",
    "artist": "Brenda Lee",
-   "top10": 3,
-   "wks": 76,
+   "top10": 4,
+   "wks": 77,
    "rank": 4,
    "lw": 4,
    "debut": "1960-12-12",
@@ -697,9 +699,9 @@
   {
    "title": "It's The Most Wonderful Time Of The Year",
    "artist": "Andy Williams",
-   "top10": 3,
-   "wks": 57,
-   "rank": 5,
+   "top10": 4,
+   "wks": 58,
+   "rank": 6,
    "lw": 5,
    "debut": "2017-01-07",
    "status": "song",
@@ -709,9 +711,9 @@
   {
    "title": "Santa Tell Me",
    "artist": "Ariana Grande",
-   "top10": 3,
-   "wks": 41,
-   "rank": 6,
+   "top10": 4,
+   "wks": 42,
+   "rank": 5,
    "lw": 6,
    "debut": "2014-12-13",
    "status": "song",
@@ -721,10 +723,10 @@
   {
    "title": "Underneath The Tree",
    "artist": "Kelly Clarkson",
-   "top10": 2,
-   "wks": 44,
+   "top10": 3,
+   "wks": 45,
    "rank": 7,
-   "lw": 8,
+   "lw": 7,
    "debut": "2013-12-21",
    "status": "song",
    "no": 37,
@@ -733,10 +735,10 @@
   {
    "title": "Sleigh Ride",
    "artist": "The Ronettes",
-   "top10": 2,
-   "wks": 43,
+   "top10": 3,
+   "wks": 44,
    "rank": 8,
-   "lw": 9,
+   "lw": 8,
    "debut": "2018-12-22",
    "status": "song",
    "no": 38,
@@ -746,9 +748,9 @@
    "title": "Let It Snow! Let It Snow! Let It Snow!",
    "artist": "Dean Martin",
    "top10": 1,
-   "wks": 46,
+   "wks": 47,
    "rank": 11,
-   "lw": 10,
+   "lw": 11,
    "debut": "2018-12-15",
    "status": "song",
    "no": 39,
@@ -757,10 +759,10 @@
   {
    "title": "The Christmas Song (Merry Christmas To You)",
    "artist": "Nat \"King\" Cole",
-   "top10": 1,
-   "wks": 60,
+   "top10": 2,
+   "wks": 61,
    "rank": 9,
-   "lw": 11,
+   "lw": 9,
    "debut": "1960-12-12",
    "status": "song",
    "no": 40,
@@ -769,10 +771,10 @@
   {
    "title": "Feliz Navidad",
    "artist": "Jose Feliciano",
-   "top10": 1,
-   "wks": 47,
+   "top10": 2,
+   "wks": 48,
    "rank": 10,
-   "lw": 12,
+   "lw": 10,
    "debut": "2017-01-07",
    "status": "song",
    "no": 41,
@@ -784,151 +786,151 @@
    "rank": 1,
    "title": "All I Want For Christmas Is You",
    "artist": "Mariah Carey",
-   "wks": 85,
+   "wks": 86,
    "lw": 1,
-   "top10": 4
+   "top10": 5
   },
   {
    "rank": 2,
-   "title": "Last Christmas",
-   "artist": "Wham!",
-   "wks": 59,
+   "title": "Jingle Bell Rock",
+   "artist": "Bobby Helms",
+   "wks": 74,
    "lw": 3,
-   "top10": 4
+   "top10": 5
   },
   {
    "rank": 3,
-   "title": "Jingle Bell Rock",
-   "artist": "Bobby Helms",
-   "wks": 73,
+   "title": "Last Christmas",
+   "artist": "Wham!",
+   "wks": 60,
    "lw": 2,
-   "top10": 4
+   "top10": 5
   },
   {
    "rank": 4,
    "title": "Rockin' Around The Christmas Tree",
    "artist": "Brenda Lee",
-   "wks": 76,
+   "wks": 77,
    "lw": 4,
-   "top10": 3
+   "top10": 4
   },
   {
    "rank": 5,
-   "title": "It's The Most Wonderful Time Of The Year",
-   "artist": "Andy Williams",
-   "wks": 57,
-   "lw": 5,
-   "top10": 3
+   "title": "Santa Tell Me",
+   "artist": "Ariana Grande",
+   "wks": 42,
+   "lw": 6,
+   "top10": 4
   },
   {
    "rank": 6,
-   "title": "Santa Tell Me",
-   "artist": "Ariana Grande",
-   "wks": 41,
-   "lw": 6,
-   "top10": 3
+   "title": "It's The Most Wonderful Time Of The Year",
+   "artist": "Andy Williams",
+   "wks": 58,
+   "lw": 5,
+   "top10": 4
   },
   {
    "rank": 7,
    "title": "Underneath The Tree",
    "artist": "Kelly Clarkson",
-   "wks": 44,
-   "lw": 8,
-   "top10": 2
+   "wks": 45,
+   "lw": 7,
+   "top10": 3
   },
   {
    "rank": 8,
    "title": "Sleigh Ride",
    "artist": "The Ronettes",
-   "wks": 43,
-   "lw": 9,
-   "top10": 2
+   "wks": 44,
+   "lw": 8,
+   "top10": 3
   },
   {
    "rank": 9,
    "title": "The Christmas Song (Merry Christmas To You)",
    "artist": "Nat \"King\" Cole",
-   "wks": 60,
-   "lw": 11,
-   "top10": 1
+   "wks": 61,
+   "lw": 9,
+   "top10": 2
   },
   {
    "rank": 10,
    "title": "Feliz Navidad",
    "artist": "Jose Feliciano",
-   "wks": 47,
-   "lw": 12,
-   "top10": 1
+   "wks": 48,
+   "lw": 10,
+   "top10": 2
   },
   {
    "rank": 11,
    "title": "Let It Snow! Let It Snow! Let It Snow!",
    "artist": "Dean Martin",
-   "wks": 46,
-   "lw": 10,
+   "wks": 47,
+   "lw": 11,
    "top10": 1
   },
   {
    "rank": 12,
    "title": "A Holly Jolly Christmas",
    "artist": "Burl Ives",
-   "wks": 55,
-   "lw": 13,
+   "wks": 56,
+   "lw": 12,
    "top10": 0
   },
   {
    "rank": 13,
    "title": "Christmas (Baby Please Come Home)",
    "artist": "Darlene Love",
-   "wks": 36,
-   "lw": 14,
+   "wks": 37,
+   "lw": 13,
    "top10": 0
   },
   {
    "rank": 14,
    "title": "It's Beginning To Look A Lot Like Christmas",
    "artist": "Michael Buble",
-   "wks": 35,
-   "lw": 15,
+   "wks": 36,
+   "lw": 14,
    "top10": 0
   },
   {
    "rank": 15,
-   "title": "Vogue",
-   "artist": "Don Toliver Featuring Tame Impala & FKA Twigs",
-   "wks": 1,
-   "lw": "NEW",
+   "title": "Run Rudolph Run",
+   "artist": "Chuck Berry",
+   "wks": 35,
+   "lw": 19,
    "top10": 0
   },
   {
    "rank": 16,
    "title": "Jingle Bells",
    "artist": "Frank Sinatra With The Orchestra & Chorus Of Gordon Jenkins",
-   "wks": 26,
-   "lw": 17,
+   "wks": 27,
+   "lw": 16,
    "top10": 0
   },
   {
    "rank": 17,
-   "title": "Deck The Halls",
-   "artist": "Nat King Cole",
-   "wks": 25,
+   "title": "White Christmas (1947)",
+   "artist": "Bing Crosby With Ken Darby Singers & John Scott Trotter & His Orchestra",
+   "wks": 48,
    "lw": 18,
    "top10": 0
   },
   {
    "rank": 18,
-   "title": "White Christmas (1947)",
-   "artist": "Bing Crosby With Ken Darby Singers & John Scott Trotter & His Orchestra",
-   "wks": 47,
-   "lw": 19,
+   "title": "Deck The Halls",
+   "artist": "Nat King Cole",
+   "wks": 26,
+   "lw": 17,
    "top10": 0
   },
   {
    "rank": 19,
-   "title": "Run Rudolph Run",
-   "artist": "Chuck Berry",
-   "wks": 34,
+   "title": "Here Comes Santa Claus (Right Down Santa Claus Lane)",
+   "artist": "Gene Autry",
+   "wks": 33,
    "lw": 22,
    "top10": 0
   },
@@ -936,12 +938,19 @@
    "rank": 20,
    "title": "It's Beginning To Look A Lot Like Christmas",
    "artist": "Perry Como And The Fontane Sisters With Mitchell Ayres And His Orchestra",
-   "wks": 35,
-   "lw": 24,
+   "wks": 36,
+   "lw": 20,
    "top10": 0
   }
  ],
  "log": [
+  {
+   "chart": "2026-12-26",
+   "newTop10": [],
+   "newSong": [],
+   "dropped": [],
+   "revived": []
+  },
   {
    "chart": "2026-12-19",
    "newTop10": [
@@ -1037,5 +1046,5 @@
    "revived": []
   }
  ],
- "updated": "2026-12-16T11:36:10.944Z"
+ "updated": "2026-12-23T05:41:47.672Z"
 }
